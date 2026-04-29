@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Bejinaru Amina</title>
+    <style>
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+        table, th, td {
+            border: 1px solid #333;
+        }
+        th, td {
+            padding: 10px;
+            text-align: left;
+        }
+        caption {
+            font-weight: bold;
+            font-size: 1.2em;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header>
+        <h1>My course homepage</h1> <p>Optional tagline here.</p>
+    </header>
+
+    <nav aria-label="Main navigation">
+        <ul>
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="form.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main id="main-content">
+        <section>
+            <h1>Contact Us</h1> 
+            <form id="contactForm" method="post" action="#" aria-label="Contact form">
+            <fieldset>
+        <legend>Your details</legend>
+        <label for="name">Full name (required):</label>
+        <input type="text" id="name" name="name">
+
+        <label for="email">Email (required):</label>
+        <input type="email" id="email" name="email">
+
+        <label for="phone">Phone (optional):</label>
+        <input type="tel" id="phone" name="phone">
+
+        <label for="dob">Date of Birth:</label>
+        <input type="date" id="dob">
+
+        <label for="age">Age (18-60):</label>
+        <input type="number" id="age">
+    </fieldset>
+
+    <fieldset>
+        <legend>Additional Info</legend>
+        <label for="website">Website URL (https://):</label>
+        <input type="url" id="website">
+
+        <label for="fileUpload">Upload Document (.pdf, .docx):</label>
+        <input type="file" id="fileUpload">
+
+        <label for="favColor">Favorite Color:</label>
+        <input type="color" id="favColor">
+    </fieldset>
+
+    <fieldset>
+        <legend>Your message</legend>
+        <label for="subject">Subject (required):</label>
+        <select id="subject" name="subject">
+            <option value="">--Please choose an option--</option>
+            <option value="feedback">Feedback</option>
+            <option value="grading">Grading Questions</option>
+            <option value="other">Other</option>
+        </select>
+
+        <label for="msg">Message (required):</label>
+        <textarea id="msg" name="message" rows="5"></textarea>
+        </fieldset>
+
+    <fieldset>
+        <legend>How did you hear about us?</legend>
+        <div>
+            <input type="radio" id="hear-course" name="hear" value="course">
+            <label for="hear-course">Course / University</label>
+        </div>
+        <div>
+            <input type="radio" id="hear-search" name="hear" value="search">
+            <label for="hear-search">Search / Web</label>
+        </div>
+        <div>
+            <input type="radio" id="hear-other" name="hear" value="other">
+            <label for="hear-other">Other</label>
+        </div>
+    </fieldset>
+
+    <button type="submit">Send message</button>
+</form>
+
+<script src="script.js"></script>
+        </section>
+
+        <section>
+            <h2>Message History</h2>
+            <table>
+                <caption>Messages Received</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">ID</th>
+                        <th scope="col">Name</th>
+                        <th scope="col">Email</th>
+                        <th scope="col">Message</th>
+                        <th scope="col">Date</th>
+                        <th scope="col">Priority</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Alice</td>
+                        <td><a href="mailto:alice@gmail.com">alice@gmail.com</a></td>
+                        <td>Hey! Just finished Lab 1!</td>
+                        <td>01.01.2026</td>
+                        <td><input type="checkbox"></td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td rowspan="3">Bob</td>
+                        <td rowspan="3"><a href="mailto:bob@e-uvt.ro">bob@e-uvt.ro</a></td>
+                        <td>Hey, how's it going?</td>
+                        <td>09.02.2026</td>
+                        <td><input type="checkbox"></td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>Do you know the deadline for Lab 3?</td>
+                        <td>09.02.2026</td>
+                        <td><input type="checkbox"></td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td>Can someone share the example solution for Lab 2?</td>
+                        <td>21.02.2026</td>
+                        <td><input type="checkbox"></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer>
+        <p>Bejinaru Amina • Web Design • Semester 2</p>
+    </footer>
+</body>
+</html>
